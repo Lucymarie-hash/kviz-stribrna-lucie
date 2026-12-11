@@ -1,0 +1,21 @@
+{
+  "_napoveda": "Výchozí hodnoty kvízu. Do aplikace se nahrají jen po kliknutí v Nastavení > Záloha. Do pole places přidejte domovy ve tvaru {\"name\":\"Domov Slunečnice\",\"city\":\"Kolín\",\"address\":\"\",\"contact\":\"\",\"phone\":\"\",\"note\":\"\"}. Po úpravě souboru je potřeba aplikaci znovu publikovat.",
+  "verze": 1,
+  "settings": {
+    "per": [2, 2, 2, 2, 2],
+    "off": {},
+    "types": { "v": true, "y": true, "o": true },
+    "order": "block",
+    "timer": 0,
+    "repeat": 0,
+    "fs": 1,
+    "notes": true,
+    "anim": "full",
+    "confetti": true,
+    "title": "Kvízové odpoledne",
+    "sub": "Dvě kola v pohodovém tempu. Nejdřív přečteme otázky a týmy si zapisují odpovědi, potom společně odhalíme správná řešení.",
+    "r1": "Otázky",
+    "r2": "Výsledky"
+  },
+  "places": []
+}

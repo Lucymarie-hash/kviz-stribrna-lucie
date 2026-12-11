@@ -1,0 +1,10 @@
+# Fotky kartiček (2,5 GB) zůstávají jen v počítači
+DATABAZE KARTICKY OBRAZKY/
+
+# Dočasné testovací kopie aplikace
+aplikace/_test*.html
+
+# Systémové soubory
+Thumbs.db
+desktop.ini
+.DS_Store
